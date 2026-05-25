@@ -1,0 +1,28 @@
+# 依赖
+node_modules/
+dist/
+
+# 个人开发环境配置
+.codewhale/
+
+# 环境变量（含敏感信息：采购平台地址、财务配置、配送地址等）
+.env
+
+# 浏览器用户数据（含登录态、Cookie 等认证信息）
+data/browser-data/
+
+# 运行时产生的数据文件
+data/input.xlsx
+data/*.xlsx
+data/result.json
+data/result-*.json
+data/result.md
+data/result-*.md
+data/screenshots/
+
+# IDE / OS
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
